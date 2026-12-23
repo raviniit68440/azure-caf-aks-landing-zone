@@ -1,0 +1,3 @@
+workload    = "aks"
+environment = "prod"
+location    = "eastus2"

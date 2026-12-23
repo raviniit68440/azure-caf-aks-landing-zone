@@ -1,0 +1,3 @@
+workload    = "aks"
+environment = "staging"
+location    = "eastus2"
